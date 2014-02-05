@@ -1,1 +1,1 @@
-Welcome to the ultimate_pong wiki!
+Welcome to the Pong Plus more wiki!
