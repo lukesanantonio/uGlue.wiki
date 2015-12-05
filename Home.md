@@ -1,1 +1,1 @@
-Welcome to the Pong Plus more wiki!
+Welcome to the wiki!
